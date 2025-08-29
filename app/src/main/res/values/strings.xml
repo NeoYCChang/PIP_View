@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">PIP_View</string>
+    <string name="title_activity_parent">ParentActivity</string>
+    <string name="title_activity_child">ChildActivity</string>
+    <string name="title_activity_child_test">ChildActivity_test</string>
+    <string name="parent_taskAffinity">com.auo.pip_view.parenttask</string>
+    <string name="child_taskAffinity">com.auo.pip_view.childtask</string>
+</resources>
